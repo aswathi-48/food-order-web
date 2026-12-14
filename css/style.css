@@ -274,6 +274,12 @@ body {
     padding: 10px 20px;
     font-size: 14px;
 }
+@media screen and (max-width: 600px) {
+    .navbar:focus-within .nav-menu {
+        display: flex;
+    }
+
+}
 
 
 @media screen and (max-width: 900px) {
