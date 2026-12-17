@@ -1,5 +1,4 @@
 
-/* Common Styles */
 
 * {
     margin: 0;
@@ -43,7 +42,7 @@ body {
     color: #ffb703;
 }
 
-/* Navigation Menu */
+/* Navigation  */
 
 .nav-menu {
     display: flex;
@@ -69,7 +68,7 @@ body {
     color: #ffb703;
 }
 
-/* Cart Button */
+/* Cart  */
 
 .cart-btn {
     display: flex;
@@ -91,7 +90,7 @@ body {
     color: white;
 }
 
-/* Hamburger Button */
+/* Hamburger  */
 
 .menu-toggle {
     display: none;
@@ -106,7 +105,7 @@ body {
 }
 
 
-/* Hero Section */
+/* Hero  */
 
 .hero-section {
     display: flex;
@@ -116,6 +115,7 @@ body {
     padding: 70px 8%;
     background-color: #fff0d9;
     min-height: 500px;
+    border-radius: 10px;
 }
 
 .content {
@@ -162,7 +162,125 @@ body {
     border-radius: 20px;
 }
 
-/* Tablet Responsive */
+
+
+/* categories  */
+
+.categories{
+    padding: 40px 20px;
+    background-color: #fdd8ad;
+    border-radius: 20px;
+    margin-top: 10px;
+    
+}
+.c-heading{
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+     margin-bottom: 30px ;
+}
+.categories-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:30px;
+    align-items: center;
+}
+
+.categories-container > div{
+    background-color: #fff8ee;
+    border:1px solid #b8b3ae;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    text-align: center;
+    width:100%;
+
+}
+.categories-container img{
+    width: 100%;
+    max-width: 250px;
+    height:150px;
+    object-fit: cover;
+    border-radius: 11px;
+    display: block;
+}
+.categories-container h3{
+    flex:1;
+    text-align: center;
+    margin-top: 40px;
+}
+.categories-container > div:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 50%;
+}
+
+
+/* food part */
+.popular-food{
+    padding: 40px 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: #fff1c9;
+}
+.f-heading{
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+    color: #252525;
+     margin-bottom: 30px ;
+}
+
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:30px;
+}
+.food-card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #fff8ee;    
+     padding: 20px;
+     border-radius: 15px;
+    border:1px solid #fdd8ad;
+ }
+
+.food-container img{
+    width:100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.food-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.food-details h3 {
+    font-size: 20px;
+    color: #252525;
+}
+.food-details p {
+    font-size: 14px;
+    color: #666;
+}.food-details h4 {
+    font-size: 16px;
+    color: #b37937;
+    font-weight: bold;
+}
+.food-details .cart-btn {
+    width: fit-content;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+@media screen and (max-width: 600px) {
+    .navbar:focus-within .nav-menu {
+        display: flex;
+    }
+
+}
+
 
 @media screen and (max-width: 900px) {
 
@@ -189,19 +307,28 @@ body {
     .hero-image img {
         height: 300px;
     }
+    .categories{
+        padding: 35px 4%;
+    }
+    .categories-container{
+        gap: 20px;
+    }
+    .categories-container img{
+        width: 110px;
+        height: 110px;
+
+    }
 
     .food-container {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1fr);
     }
 
 }
 
 
-/* Mobile Responsive */
 
 @media screen and (max-width: 600px) {
 
-    /* Navbar */
 
     .navbar {
         padding: 18px 5%;
@@ -213,20 +340,17 @@ body {
         font-size: 25px;
     }
 
-    /* Show Hamburger */
 
     .menu-toggle {
         display: block;
         z-index: 1001;
     }
 
-    /* Hide Close Icon Initially */
 
     .close-icon {
         display: none;
     }
 
-    /* Navigation Menu */
 
     .nav-menu {
         display: none;
@@ -242,7 +366,6 @@ body {
         box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
     }
 
-    /* Show Menu When Active */
 
     .nav-menu.active {
         display: flex;
@@ -263,7 +386,6 @@ body {
     }
 
 
-    /* Hero Section */
 
     .hero-section {
         flex-direction: column;
@@ -288,6 +410,26 @@ body {
         width: 100%;
         max-width: 350px;
         height: auto;
+    }
+
+    .categories-container{
+        grid-template-columns: 1fr;
+    }
+    .categories-container>div:last-child{
+        width:100%;
+    }
+
+    .food-card{
+        flex-direction: column;
+        text-align: center;
+    }
+    .food-container img{
+        width: 100%;
+        max-width: 250px;
+        height: 150px;
+    }
+    .food-details{
+        align-items: center;
     }
 
 
