@@ -22,7 +22,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #252525;
+    background-color: #700b1c;
     padding: 20px 8%;
     position: sticky;
     top: 0;
@@ -39,7 +39,7 @@ body {
 }
 
 .logo span {
-    color: #ffb703;
+    color: #ff9f1c;
 }
 
 /* Navigation  */
@@ -47,20 +47,24 @@ body {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 35px;
+    gap: 100px;
+
+}
+.menu-check {
+    display: none;
 }
 
 .nav-menu ul {
     display: flex;
     align-items: center;
     list-style: none;
-    gap: 30px;
+    gap: 88px;
 }
 
 .nav-menu ul li a {
     text-decoration: none;
     color: white;
-    font-size: 16px;
+    font-size: 17px;
     transition: 0.3s;
 }
 
@@ -74,7 +78,8 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
-    background-color: #ffb703;
+    background-color: #fb8500;
+
     color: #252525;
     border: none;
     padding: 12px 25px;
@@ -86,8 +91,9 @@ body {
 }
 
 .cart-btn:hover {
-    background-color: #fb8500;
     color: white;
+    background-color: #fd9116;
+
 }
 
 /* Hamburger  */
@@ -113,7 +119,7 @@ body {
     align-items: center;
     gap: 40px;
     padding: 70px 8%;
-    background-color: #fff0d9;
+    background-color: #fff3e0;
     min-height: 500px;
     border-radius: 10px;
 }
@@ -122,9 +128,13 @@ body {
     flex: 1;
 }
 
+.hero-section span {
+    color: #700b1c;
+}
+
 .hero-section h1 {
     font-size: 45px;
-    color: #252525;
+    color: #ff9f1c;
     margin-bottom: 20px;
 }
 
@@ -137,7 +147,7 @@ body {
 
 .order-btn {
     display: inline-block;
-    background-color: #fb8500;
+    background-color: #700b1c;
     color: white;
     text-decoration: none;
     padding: 15px 30px;
@@ -146,7 +156,7 @@ body {
 }
 
 .order-btn:hover {
-    background-color: #252525;
+    background-color: #550b17;
 }
 
 .hero-image {
@@ -156,8 +166,8 @@ body {
 
 .hero-image img {
     width: 100%;
-    max-width: 400px;
-    height: 400px;
+    max-width: 668px;
+    height: 424px;
     object-fit: cover;
     border-radius: 20px;
 }
@@ -284,17 +294,49 @@ body {
 
 @media screen and (max-width: 900px) {
 
-    .navbar {
-        padding: 20px 4%;
+    .menu-toggle {
+        display: block;
+        color: white;
+        cursor: pointer;
+    }
+
+    .close-icon {
+        display: none;
+        font-size: 28px;
     }
 
     .nav-menu {
-        gap: 20px;
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #252525;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+
+    /* Show navbar when checkbox is checked */
+    .menu-check:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    /* Change hamburger to close icon */
+    .menu-check:checked + .menu-toggle .menu-icon {
+        display: none;
+    }
+
+    .menu-check:checked + .menu-toggle .close-icon {
+        display: block;
     }
 
     .nav-menu ul {
-        gap: 15px;
+        flex-direction: column;
+        gap: 22px;
     }
+    
 
     .hero-section {
         padding: 50px 5%;
@@ -324,6 +366,10 @@ body {
     }
 
 }
+
+
+
+
 
 
 
