@@ -1,4 +1,5 @@
 
+/* Common CSS */
 
 * {
     margin: 0;
@@ -42,14 +43,14 @@ body {
     color: #ff9f1c;
 }
 
-/* Navigation  */
+/* Navigation */
 
 .nav-menu {
     display: flex;
     align-items: center;
     gap: 100px;
-
 }
+
 .menu-check {
     display: none;
 }
@@ -72,14 +73,13 @@ body {
     color: #ffb703;
 }
 
-/* Cart  */
+/* Cart */
 
 .cart-btn {
     display: flex;
     align-items: center;
     gap: 8px;
     background-color: #fb8500;
-
     color: #252525;
     border: none;
     padding: 12px 25px;
@@ -93,10 +93,9 @@ body {
 .cart-btn:hover {
     color: white;
     background-color: #fd9116;
-
 }
 
-/* Hamburger  */
+/* Hamburger */
 
 .menu-toggle {
     display: none;
@@ -111,7 +110,7 @@ body {
 }
 
 
-/* Hero  */
+/* Hero Section */
 
 .hero-section {
     display: flex;
@@ -173,319 +172,7 @@ body {
 }
 
 
-
-/* categories  */
-
-.categories{
-    padding: 40px 20px;
-    background-color: #fdd8ad;
-    border-radius: 20px;
-    margin-top: 10px;
-    
-}
-.c-heading{
-    font-size: 30px;
-    font-weight: 900;
-    text-align: center;
-     margin-bottom: 30px ;
-}
-.categories-container{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap:30px;
-    align-items: center;
-}
-
-.categories-container > div{
-    background-color: #fff8ee;
-    border:1px solid #b8b3ae;
-    padding: 20px;
-    border-radius: 16px;
-    display: flex;
-    text-align: center;
-    width:100%;
-
-}
-.categories-container img{
-    width: 100%;
-    max-width: 250px;
-    height:150px;
-    object-fit: cover;
-    border-radius: 11px;
-    display: block;
-}
-.categories-container h3{
-    flex:1;
-    text-align: center;
-    margin-top: 40px;
-}
-.categories-container > div:last-child {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: 50%;
-}
-
-
-/* food part */
-.popular-food{
-    padding: 40px 20px;
-    border-radius: 20px;
-    margin-top: 20px;
-    background-color: #fff1c9;
-}
-.f-heading{
-    font-size: 30px;
-    font-weight: 900;
-    text-align: center;
-    color: #252525;
-     margin-bottom: 30px ;
-}
-
-.food-container{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap:30px;
-}
-.food-card{
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    background-color: #fff8ee;    
-     padding: 20px;
-     border-radius: 15px;
-    border:1px solid #fdd8ad;
- }
-
-.food-container img{
-    width:100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 15px;
-}
-.food-details {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-.food-details h3 {
-    font-size: 20px;
-    color: #252525;
-}
-.food-details p {
-    font-size: 14px;
-    color: #666;
-}.food-details h4 {
-    font-size: 16px;
-    color: #b37937;
-    font-weight: bold;
-}
-.food-details .cart-btn {
-    width: fit-content;
-    padding: 10px 20px;
-    font-size: 14px;
-}
-@media screen and (max-width: 600px) {
-    .navbar:focus-within .nav-menu {
-        display: flex;
-    }
-
-}
-
-
-@media screen and (max-width: 900px) {
-
-    .menu-toggle {
-        display: block;
-        color: white;
-        cursor: pointer;
-    }
-
-    .close-icon {
-        display: none;
-        font-size: 28px;
-    }
-
-    .nav-menu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #252525;
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-        padding: 25px 20px;
-    }
-
-    /* Show navbar when checkbox is checked */
-    .menu-check:checked ~ .nav-menu {
-        display: flex;
-    }
-
-    /* Change hamburger to close icon */
-    .menu-check:checked + .menu-toggle .menu-icon {
-        display: none;
-    }
-
-    .menu-check:checked + .menu-toggle .close-icon {
-        display: block;
-    }
-
-    .nav-menu ul {
-        flex-direction: column;
-        gap: 22px;
-    }
-    
-
-    .hero-section {
-        padding: 50px 5%;
-    }
-
-    .hero-section h1 {
-        font-size: 35px;
-    }
-
-    .hero-image img {
-        height: 300px;
-    }
-    .categories{
-        padding: 35px 4%;
-    }
-    .categories-container{
-        gap: 20px;
-    }
-    .categories-container img{
-        width: 110px;
-        height: 110px;
-
-    }
-
-    .food-container {
-        grid-template-columns: repeat(1fr);
-    }
-
-}
-
-
-
-
-
-
-
-@media screen and (max-width: 600px) {
-
-
-    .navbar {
-        padding: 18px 5%;
-        position: sticky;
-        top: 0;
-    }
-
-    .logo {
-        font-size: 25px;
-    }
-
-
-    .menu-toggle {
-        display: block;
-        z-index: 1001;
-    }
-
-
-    .close-icon {
-        display: none;
-    }
-
-
-    .nav-menu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #252525;
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-        padding: 25px 20px;
-        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
-    }
-
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    .nav-menu ul {
-        flex-direction: column;
-        gap: 22px;
-    }
-
-    .nav-menu ul li a {
-        font-size: 17px;
-    }
-
-    .cart-btn {
-        width: 150px;
-        justify-content: center;
-    }
-
-
-
-    .hero-section {
-        flex-direction: column;
-        text-align: center;
-        padding: 40px 20px;
-    }
-
-    .hero-section h1 {
-        font-size: 30px;
-    }
-
-    .hero-section p {
-        font-size: 15px;
-    }
-
-    .hero-image {
-        width: 100%;
-        text-align: center;
-    }
-
-    .hero-image img {
-        width: 100%;
-        max-width: 350px;
-        height: auto;
-    }
-
-    .categories-container{
-        grid-template-columns: 1fr;
-    }
-    .categories-container>div:last-child{
-        width:100%;
-    }
-
-    .food-card{
-        flex-direction: column;
-        text-align: center;
-    }
-    .food-container img{
-        width: 100%;
-        max-width: 250px;
-        height: 150px;
-    }
-    .food-details{
-        align-items: center;
-    }
-
-
-
-}
-
-
-
-
-
+/* Explore Our Categories */
 
 .categories-section {
     background-color: #fdcf96;
@@ -509,8 +196,12 @@ body {
 }
 
 .category-card {
+    background-color: #fff8ee;
+    border-radius: 15px;
+    overflow: hidden;
     cursor: pointer;
     transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .category-card img {
@@ -518,22 +209,27 @@ body {
     width: 100%;
     height: 180px;
     object-fit: cover;
-    border-radius: 15px;
+    transition: 0.3s;
 }
 
 .category-card h3 {
-    margin-top: 12px;
+    padding: 18px 10px;
     text-align: center;
     font-size: 22px;
-    color: #fb8500;
+    color: #700b1c;
 }
 
 .category-card:hover {
-    transform: translateY(-12px);
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
 }
 
 
-
+/* Popular Foods Section */
 
 .popular-section {
     background-color: #f6d89d;
@@ -624,10 +320,61 @@ body {
 
 .add-cart-btn:hover {
     background-color: #252525;
-    color: #f1e6e6;
+    color: white;
 }
 
+
+/* Tablet Responsive */
+
 @media screen and (max-width: 900px) {
+
+    .menu-toggle {
+        display: block;
+        color: white;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #252525;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+
+    .menu-check:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .menu-check:checked + .menu-toggle .menu-icon {
+        display: none;
+    }
+
+    .menu-check:checked + .menu-toggle .close-icon {
+        display: block;
+        font-size: 28px;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .hero-section {
+        padding: 50px 5%;
+    }
+
+    .hero-section h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
 
     .categories-section,
     .popular-section {
@@ -643,14 +390,69 @@ body {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
+
 }
 
 
+/* Mobile Responsive */
+
 @media screen and (max-width: 600px) {
 
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-menu {
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .nav-menu ul li a {
+        font-size: 17px;
+    }
+
+    .cart-btn {
+        width: 150px;
+        justify-content: center;
+    }
+
+    /* Hero */
+
     .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
         min-height: auto;
     }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    /* Categories */
 
     .categories-section,
     .popular-section {
@@ -674,14 +476,16 @@ body {
 
     .category-card h3 {
         font-size: 18px;
+        padding: 14px 5px;
     }
 
-    
     .category-card:last-child {
         grid-column: 1 / -1;
         justify-self: center;
         width: calc(50% - 7.5px);
     }
+
+    /* Popular Foods */
 
     .food-container {
         grid-template-columns: 1fr;
@@ -690,8 +494,11 @@ body {
     .food-card img {
         height: 200px;
     }
+
 }
 
+
+/* Small Mobile */
 
 @media screen and (max-width: 400px) {
 
@@ -702,13 +509,13 @@ body {
     .hero-section h1 {
         font-size: 26px;
     }
+
+    .categories-container {
+        gap: 10px;
+    }
+
+    .category-card img {
+        height: 120px;
+    }
+
 }
-
-
-
-
-
-
-
-
-
