@@ -176,54 +176,54 @@ body {
 
 /* categories  */
 
-.categories{
+.categories {
     padding: 40px 20px;
     background-color: #fdd8ad;
     border-radius: 20px;
     margin-top: 10px;
-    
 }
-.c-heading{
+.c-heading {
     font-size: 30px;
     font-weight: 900;
     text-align: center;
-     margin-bottom: 30px ;
-}
-.categories-container{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap:30px;
-    align-items: center;
+    margin-bottom: 30px;
 }
 
-.categories-container > div{
+.categories-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: center;
+}
+.categories-container > div {
     background-color: #fff8ee;
-    border:1px solid #b8b3ae;
+    border: 1px solid #b8b3ae;
     padding: 20px;
     border-radius: 16px;
     display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    width:100%;
-
+    width: 100%;
 }
-.categories-container img{
+.categories-container img {
     width: 100%;
     max-width: 250px;
-    height:150px;
+    height: 150px;
     object-fit: cover;
     border-radius: 11px;
     display: block;
 }
-.categories-container h3{
-    flex:1;
+.categories-container h3 {
+    margin-top: 12px;
     text-align: center;
-    margin-top: 40px;
+    font-size: 20px;
 }
-.categories-container > div:last-child {
+/* .categories-container > div:last-child {
     grid-column: 1 / -1;
     justify-self: center;
     width: 50%;
-}
+} */
 
 
 /* food part */
@@ -284,6 +284,111 @@ body {
     padding: 10px 20px;
     font-size: 14px;
 }
+
+/* About */
+.about{
+    display: grid;
+    grid-template-columns: 480px 1fr;
+    align-items: center;
+    background-color: #ffedda;
+    padding :50px 60px;
+    border-radius: 20px;
+    margin-top: 30px;
+    gap:20px;
+}
+.a-c {
+    background-color: #fde1c9;
+    padding: 30px;
+    border-radius: 20px;
+    width: 85%;
+    justify-self: start;
+}
+.a-c p{
+    color:rgb(18, 14, 14);
+    font-weight:549;
+    line-height: 30.1px;
+    
+}
+.a-img{
+    height: 300px;
+    width:300px;
+    margin-left: 80px;
+}
+.a-img img{
+    width: 350px;
+    height:350px ;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.a-content {
+    width:100%;
+    margin-right: 60px;
+    padding: 0;
+}
+.a-h {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.a-content p {
+    font-size: 16px;
+    line-height:1.7cap;
+    margin-bottom: 15px;
+}
+.a-button{
+    padding:10px 20px;
+    background-color: #fb8500;
+    border: 0;
+    font-weight: bold;
+    border-radius: 20px;
+    margin: 30px;
+    margin-bottom: 10px;
+}
+.a-button:hover{
+    color:white
+}
+
+@media (max-width: 768px) {
+
+    .about {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+        gap: 15px;
+        overflow: hidden;
+    }
+    .a-img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .a-img img {
+        width: 220px;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+    }
+    .a-c {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+    .a-h {
+        font-size: 25px;
+    }
+    .a-c p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    .a-button {
+        display: block;
+        margin: 15px auto 0;
+    }
+}
+
 @media screen and (max-width: 600px) {
     .navbar:focus-within .nav-menu {
         display: flex;
@@ -460,6 +565,7 @@ body {
 
     .categories-container{
         grid-template-columns: 1fr;
+        margin-left: 50px;
     }
     .categories-container>div:last-child{
         width:100%;
@@ -631,7 +737,7 @@ body {
 
     .categories-section,
     .popular-section {
-        padding: 50px 5%;
+    padding: 50px 5%;
     }
 
     .categories-container {
@@ -677,11 +783,11 @@ body {
     }
 
     
-    .category-card:last-child {
+    /* .category-card:last-child {
         grid-column: 1 / -1;
         justify-self: center;
         width: calc(50% - 7.5px);
-    }
+    } */
 
     .food-container {
         grid-template-columns: 1fr;
