@@ -350,7 +350,8 @@ body {
     margin-bottom: 10px;
 }
 .a-button:hover{
-    color:white
+    color:white;
+    transition: 0.3s;
 }
 
 @media (max-width: 768px) {
